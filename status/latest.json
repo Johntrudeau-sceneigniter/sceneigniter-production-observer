@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T14:27:02.654653+00:00",
+  "checked_at": "2026-11-29T14:29:02.723477+00:00",
   "healthy": false,
   "checks": {
     "api_database": true,
@@ -8,11 +8,11 @@
     "google_auth_redirect": true
   },
   "crawler_day": {
-    "2026-11-27": {
+    "2026-11-28": {
       "available": true,
       "closed": true
     },
-    "2026-11-28": {
+    "2026-11-29": {
       "available": true,
       "closed": false
     }
