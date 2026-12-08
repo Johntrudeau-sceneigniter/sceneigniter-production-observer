@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-07T17:26:40.373884+00:00",
+  "checked_at": "2026-12-08T17:01:35.210552+00:00",
   "healthy": false,
   "checks": {
     "api_database": true,
-    "public_profiles": true,
+    "public_profiles": false,
     "public_events": true,
     "google_auth_redirect": true
   },
   "crawler_day": {
-    "2026-12-06": {
+    "2026-12-07": {
       "available": true,
       "closed": true
     },
-    "2026-12-07": {
+    "2026-12-08": {
       "available": true,
       "closed": false
     }
   },
   "operations": {
-    "endpoint_healthy": true,
+    "endpoint_healthy": false,
     "established_regions_present": true,
     "no_crawlers_need_attention": false,
     "no_unrecovered_failures": false,
