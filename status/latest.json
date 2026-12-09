@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-08T17:01:35.210552+00:00",
+  "checked_at": "2026-12-09T19:18:13.011497+00:00",
   "healthy": false,
   "checks": {
     "api_database": true,
-    "public_profiles": false,
+    "public_profiles": true,
     "public_events": true,
     "google_auth_redirect": true
   },
   "crawler_day": {
-    "2026-12-07": {
+    "2026-12-08": {
       "available": true,
       "closed": true
     },
-    "2026-12-08": {
+    "2026-12-09": {
       "available": true,
       "closed": false
     }
